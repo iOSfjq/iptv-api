@@ -1,5 +1,5 @@
 🕘️更新时间,#genre#
-2027-01-01 01:43:03,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
+2027-01-02 01:56:43,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
 
 📺央视频道,#genre#
 CCTV-13,https://event.pull.hebtv.com/jishi/cp1.m3u8$订阅源
@@ -25,7 +25,6 @@ Viutv,http://php.jdshipin.com:8880/PLTV/iptv.php?id=viutv$订阅源
 
 📡卫视频道,#genre#
 浙江卫视,http://ali-xwl.cztv.com/live/channel01720Plxw.m3u8$订阅源
-东南卫视,https://mursor.ottiptv.cc/migu/849116810.m3u8?migutoken=ad976df27541634d48bff15b8b728ee22c4f2bf2181fad4fa40783e630a37964b7730d984f07e7bf2589fe16df0dfbf948564d9c7ab9915a6810797f7f0f7933fa7b584e52143a8100bdd2342e$订阅源
 东南卫视,https://mursor.ottiptv.cc/migu/849116810.m3u8?migutoken=1b13380901d8658af0c1bbdaf8365a02a4e69877b7d8747607844488440c5def6f35ce9689cd523195900a666b0857e4d902d3ba90e4c112a752e155ebc9a124a6ecb87dd16620a6a5d50c0c11$订阅源
 东南卫视,https://mursor.ottiptv.cc/migu/849116810.m3u8?migutoken=03a8d119f232350e9e2a430429987c409174fb68e46971a9601b30688ffc88d60dae578c07c5e109fdd53ab670f8009ccee29d608bc307586604c8036f7618aec907a03e80e0ca7223a1c5626b$订阅源
 东南卫视,https://mursor.ottiptv.cc/migu/849116810.m3u8?migutoken=780a042bc603cad13a43698a266dee97db1365b33ab889ec128b20b1f9c7d53ed718ee8eabfe935cf06b1b94d30c302d3b51a0c81d92065d6ac23a8a0cdf75a4f03c024bea74bee209b77ab55d$订阅源
